@@ -5,12 +5,9 @@
 .pub-cache/
 .pub/
 build/
-pubspec.lock
 *.iml
 .idea/
 .vscode/
-android/
-ios/
 linux/
 macos/
 web/
