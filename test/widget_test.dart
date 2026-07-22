@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:mechoncall/app/app.dart';
+import 'package:mechoncall/app.dart';
 
 void main() {
   testWidgets('App renders', (WidgetTester tester) async {

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "289253507920",
+    "project_id": "mech-on-call-5a81d",
+    "storage_bucket": "mech-on-call-5a81d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289253507920:android:918f86f521b4be37d1a255",
+        "android_client_info": {
+          "package_name": "com.mech.call"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWFmniy9CB6svniXy9jEAd5tUh6R6bNYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
